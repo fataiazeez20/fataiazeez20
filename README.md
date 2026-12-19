@@ -1,52 +1,57 @@
-# Hi, I'm Fatai Azeez 👋
+# Hi, I'm Azeez 👋
 
-### Junior DevOps Engineer | Linux | AWS | Docker | CI/CD
+### Junior DevOps Engineer | Cloud & CI/CD | Open to International Opportunities
 
-I'm a Junior DevOps Engineer focused on **Linux, cloud infrastructure, automation, containers, and CI/CD**.
+I'm passionate about cloud infrastructure, automation, CI/CD, containerization, and deployment operations.
 
-I build hands-on projects to develop practical DevOps skills and understand how applications are **built, containerized, deployed, and automated**.
+I enjoy learning through hands-on projects, building practical solutions, and improving my understanding of how applications are deployed, monitored, and maintained.
 
----
+I'm currently developing my DevOps engineering skills and looking for opportunities to learn, contribute, and grow within a professional engineering team.
 
-## 🧰 Skills
+## 🛠️ Technical Skills
 
-* Linux / Ubuntu & Bash
-* AWS & EC2
-* Docker & Docker Compose
-* Git & GitHub
-* GitHub Actions & CI/CD
-* GitHub Container Registry (GHCR)
-* Nginx
-* SSH
-* Ansible
+**Cloud:** AWS (EC2, S3, IAM, CloudWatch)
 
----
+**Operating Systems:** Linux (Ubuntu)
 
-## 🚀 Featured Project
+**Version Control:** Git, GitHub
 
-### 🖥️ DevOps Portfolio
+**CI/CD:** GitHub Actions
 
-A personal portfolio website and hands-on DevOps project.
+**Containerization:** Docker fundamentals
 
-**Built with:** HTML, CSS, JavaScript, Docker, Docker Compose, Nginx, Git & GitHub.
+**Deployment & Hosting:** Cloudflare Pages
 
-**DevOps workflow:**
+**Monitoring:** UptimeRobot, AWS CloudWatch
 
-```text
-Git → GitHub → GitHub Actions → Docker → GHCR → AWS EC2 → Nginx
-```
+**Web Technologies:** JavaScript, React, Vite, npm
 
-🔗 **Portfolio:** [azeezdevops.com](https://azeezdevops.com)
+## 🚀 Featured Projects
 
----
+### Ziggy Hub – Production Website Deployment
 
-## 🤝 Connect With Me
+- Deployed a React/Vite website using Cloudflare Pages.
+- Configured automated build workflows with GitHub Actions.
+- Managed source code using Git and GitHub.
+- Configured uptime monitoring with UptimeRobot.
+- Used AWS S3 for cloud storage and backups.
+- Reviewed infrastructure and identified opportunities to reduce cloud costs.
 
-📧 **Email:** [fataiazeez2026@gmail.com](mailto:fataiazeez2026@gmail.com)
-💻 **Linkedin:** [@fataiazeez26](https://linkedin.com/in/fataiazeez26)
+🔗 Live Website: https://ziggyhub.net
 
----
+🔗 Repository: https://github.com/fataiazeez20/ZIGGY-HUB
 
-### ⚡ Learn by building. Automate what you can. Keep improving.
+## 🎯 Career Goals
 
+I'm working towards becoming a skilled DevOps Engineer, with interests in:
 
+- Cloud Engineering
+- CI/CD Automation
+- Infrastructure Management
+- Containerization
+- Cloud Monitoring
+
+Open to junior-level opportunities, remote roles, and international opportunities.
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/fataiazeez26/
